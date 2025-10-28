@@ -132,6 +132,26 @@ Tweak effects in `PostProcessing.jsx`:
 - Modern browsers with WebGL2 support
 - Chrome, Firefox, Safari, Edge (latest versions)
 
+## Deployment
+
+### Vercel (Recommended)
+
+1. Go to [vercel.com](https://vercel.com)
+2. Sign in or create an account
+3. Click "New Project"
+4. Import your GitHub repository (https://github.com/DineshMurugan2022/three.js)
+5. Vercel will automatically detect the project settings:
+   - Framework: Vite
+   - Build command: `npm run build`
+   - Output directory: `dist`
+6. Click "Deploy" and wait for the build to complete
+
+The project includes configuration files (`vercel.json`) to handle client-side routing and refresh issues.
+
+### GitHub Pages
+
+The project also includes files to support GitHub Pages deployment with proper routing handling.
+
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
